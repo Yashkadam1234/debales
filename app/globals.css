@@ -1,24 +1,17 @@
-@import "tailwindcss";
+/* Tailwind v3 setup */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
+/* Force light theme */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f3f4f6;   /* light gray */
+  --foreground: #111827;   /* dark text */
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+/* REMOVE dark mode override (this was causing black screen) */
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+/* Base styles */
 body {
   background: var(--background);
   color: var(--foreground);
